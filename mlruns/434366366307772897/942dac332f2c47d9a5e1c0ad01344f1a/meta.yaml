@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/thekashishbhagat/Downloads/test-docker/Flask-Sept-26/mlruns/434366366307772897/942dac332f2c47d9a5e1c0ad01344f1a/artifacts
+end_time: 1797947029756
+entry_point_name: ''
+experiment_id: '434366366307772897'
+lifecycle_stage: active
+run_id: 942dac332f2c47d9a5e1c0ad01344f1a
+run_name: hyperparam_run_3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797947028015
+status: 3
+tags: []
+user_id: thekashishbhagat

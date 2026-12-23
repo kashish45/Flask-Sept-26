@@ -1,0 +1,22 @@
+artifact_path: file:///Users/thekashishbhagat/Downloads/test-docker/Flask-Sept-26/mlruns/434366366307772897/models/m-75d5219ce69b48a6ae024f64897211ea/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.1.4
+model_id: m-75d5219ce69b48a6ae024f64897211ea
+model_size_bytes: 235166
+model_uuid: m-75d5219ce69b48a6ae024f64897211ea
+prompts: null
+run_id: 716b29ce5ee846f5b2e7bd44d7c55627
+utc_time_created: '2026-12-22 13:43:58.178670'
